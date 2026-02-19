@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+<h2 class="logo">Saleem</h2>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<section class="skills">
+<h2>Contact Me</h2>
+
+<form id="contactForm" style="max-width:400px;margin:auto;margin-top:20px;">
+<input type="text" id="name" placeholder="Your Name" style="width:100%;padding:10px;margin:10px 0;">
+<input type="email" id="email" placeholder="Your Email" style="width:100%;padding:10px;margin:10px 0;">
+<textarea id="message" placeholder="Your Message" style="width:100%;padding:10px;margin:10px 0;"></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+<p id="msg" style="margin-top:15px;"></p>
+
+</section>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e){
+e.preventDefault();
+
+let name=document.getElementById("name").value;
+let email=document.getElementById("email").value;
+let message=document.getElementById("message").value;
+let msg=document.getElementById("msg");
+
+if(name=="" || email=="" || message==""){
+msg.innerHTML="Please fill all fields";
+msg.style.color="red";
+}
+else{
+msg.innerHTML="Message sent successfully!";
+msg.style.color="lightgreen";
+document.getElementById("contactForm").reset();
+}
+});
+</script>
+
+</body>
+</html>

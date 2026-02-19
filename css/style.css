@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fb;
+color:#1f2937;
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 60px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.08);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+color:#2563eb;
+font-weight:600;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:#374151;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#2563eb;
+}
+
+/* HERO SECTION */
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-around;
+min-height:90vh;
+padding:40px;
+flex-wrap:wrap;
+background:linear-gradient(120deg,#eef2ff,#ffffff);
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero-text h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero-text span{
+color:#2563eb;
+}
+
+.hero-text p{
+color:#4b5563;
+margin-bottom:20px;
+}
+
+/* BUTTON */
+button{
+background:#2563eb;
+border:none;
+padding:12px 28px;
+color:white;
+font-weight:500;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#1d4ed8;
+transform:translateY(-2px);
+}
+
+/* IMAGE */
+.hero img{
+width:260px;
+border-radius:18px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* SECTIONS */
+.skills{
+padding:70px 20px;
+text-align:center;
+background:white;
+}
+
+.skills h2{
+font-size:30px;
+margin-bottom:40px;
+color:#2563eb;
+}
+
+/* CARDS */
+.skill-box{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+}
+
+.card{
+background:#f1f5f9;
+padding:25px;
+width:200px;
+border-radius:12px;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.card:hover{
+transform:translateY(-8px);
+background:#2563eb;
+color:white;
+}
+
+/* FORM */
+input, textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:8px;
+border:1px solid #d1d5db;
+outline:none;
+background:white;
+}
+
+textarea{
+height:120px;
+resize:none;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+nav{padding:15px 20px;flex-direction:column;gap:10px;}
+.hero{flex-direction:column;text-align:center;}
+.hero-text h1{font-size:28px;}
+}
